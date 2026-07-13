@@ -1,0 +1,6 @@
+*.vcf.gz
+*.bam
+*.sam
+*.tmp
+.DS_Store
+.Rhistory

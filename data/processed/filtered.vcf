@@ -1,0 +1,5 @@
+##fileformat=VCFv4.2
+##contig=<ID=chr1>
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Read depth">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+#CHROMPOSIDREFALTQUALFILTERINFOFORMATSAMPLE1
